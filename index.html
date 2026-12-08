@@ -98,7 +98,7 @@
                     </div>
                     <div>
                         <h1 class="font-bold text-lg leading-tight">Market Performance Tracker</h1>
-                        <p class="text-xs text-slate-500 dark:text-slate-400">Edukasi Pergerakan Emas & Hang Seng (1H / 4H / 1D)</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">Edukasi Pergerakan Emas & Hang Seng (1H / 4H / 1D / Mingguan / Bulanan)</p>
                     </div>
                 </div>
 
@@ -186,6 +186,63 @@
                 </div>
             </div>
 
+            <!-- ==================== EVALUASI PERFORMA MINGGUAN & BULANAN (TARGET +2.5%) ==================== -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- Kartu Performa 1 Minggu (7 Hari) -->
+                <div class="bg-lightcard dark:bg-darkcard p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-wider block">Evaluasi 1 Minggu (7 Hari)</span>
+                            <h3 class="text-lg font-extrabold">Target Kenaikan: +2.50%</h3>
+                        </div>
+                        <span id="weeklyStatusBadge" class="px-3 py-1 rounded-xl text-xs font-extrabold bg-slate-500/10 text-slate-400">
+                            Memuat...
+                        </span>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3 pt-2">
+                        <div class="bg-slate-50 dark:bg-slate-900/60 p-3.5 rounded-xl border border-slate-100 dark:border-slate-800">
+                            <span class="text-[11px] text-slate-400 block mb-1">Pergerakan Aktual (7D)</span>
+                            <span id="weeklyActualPct" class="text-xl font-extrabold">0.00%</span>
+                            <span id="weeklyPriceRange" class="text-[11px] text-slate-500 block mt-0.5">-</span>
+                        </div>
+                        <div class="bg-slate-50 dark:bg-slate-900/60 p-3.5 rounded-xl border border-slate-100 dark:border-slate-800">
+                            <span class="text-[11px] text-slate-400 block mb-1">Selisih dari Batas +2.5%</span>
+                            <span id="weeklyThresholdDiff" class="text-xl font-extrabold">0.00%</span>
+                            <span id="weeklyThresholdNote" class="text-[11px] text-slate-500 block mt-0.5">-</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kartu Performa 1 Bulan (30 Hari) -->
+                <div class="bg-lightcard dark:bg-darkcard p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-wider block">Evaluasi 1 Bulan (30 Hari)</span>
+                            <h3 class="text-lg font-extrabold">Target Kenaikan: +2.50%</h3>
+                        </div>
+                        <span id="monthlyStatusBadge" class="px-3 py-1 rounded-xl text-xs font-extrabold bg-slate-500/10 text-slate-400">
+                            Memuat...
+                        </span>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3 pt-2">
+                        <div class="bg-slate-50 dark:bg-slate-900/60 p-3.5 rounded-xl border border-slate-100 dark:border-slate-800">
+                            <span class="text-[11px] text-slate-400 block mb-1">Pergerakan Aktual (30D)</span>
+                            <span id="monthlyActualPct" class="text-xl font-extrabold">0.00%</span>
+                            <span id="monthlyPriceRange" class="text-[11px] text-slate-500 block mt-0.5">-</span>
+                        </div>
+                        <div class="bg-slate-50 dark:bg-slate-900/60 p-3.5 rounded-xl border border-slate-100 dark:border-slate-800">
+                            <span class="text-[11px] text-slate-400 block mb-1">Selisih dari Batas +2.5%</span>
+                            <span id="monthlyThresholdDiff" class="text-xl font-extrabold">0.00%</span>
+                            <span id="monthlyThresholdNote" class="text-[11px] text-slate-500 block mt-0.5">-</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
             <!-- Custom Chart Container -->
             <div class="bg-lightcard dark:bg-darkcard p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
                 <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 gap-4">
@@ -256,7 +313,7 @@
                 </div>
                 <ul class="list-disc pl-5 space-y-1">
                     <li><strong>Layanan Gratis & Non-Komersial:</strong> Dashboard ini dibangun secara mandiri untuk tujuan edukasi pasar dan informasi umum tanpa dipungut biaya apa pun.</li>
-                    <li><strong>Indikatif Data:</strong> Data Emas menggunakan referensi pasar spot digital (PAXG/USDT via Binance Data Vision API), sedangkan data Hang Seng menggunakan simulasi/referensi indeks. Harga dapat memiliki selisih dengan kuotasi resmi pada platform transaksi berjangka dan bukan merupakan rekomendasi beli/jual.</li>
+                    <li><strong>Indikatif Data & Ambang 2.5%:</strong> Evaluasi PLUS/MINUS diukur terhadap ambang kenaikan +2.50% pada periode 7 hari dan 30 hari. Data Emas menggunakan referensi pasar spot digital (PAXG/USDT via Binance Data Vision API), sedangkan data Hang Seng menggunakan simulasi/referensi indeks.</li>
                     <li><strong>Hak Cipta & Anti-Penyalahgunaan:</strong> Dilarang keras memperjualbelikan atau memungut biaya akses atas tautan aplikasi web ini.</li>
                 </ul>
                 <div class="pt-2 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row justify-between items-center gap-2 text-[11px]">
@@ -270,11 +327,11 @@
 
     <!-- App JavaScript Logic -->
     <script>
-        // --- Konfigurasi Kredensial Login (Base64 Encoded agar tidak terbaca langsung) ---
-        // Username: zus7 | Password: M.U. degradasi
+        // --- Kredensial Login (Username: zus7 | Password: M.U. degradasi) ---
         const AUTH_USER_B64 = "enVzNw==";
-        const AUTH_PASS_B64 = "TS5VLCBkZWdyYWRhc2k=";
+        const AUTH_PASS_B64 = "TS5VLiBkZWdyYWRhc2k=";
         const SESSION_KEY = "mkt_tracker_auth_v1";
+        const TARGET_THRESHOLD_PCT = 2.5; // Batas +2.5%
 
         let currentAsset = 'gold';     // 'gold' | 'hangseng'
         let currentTimeframe = '1h';   // '1h' | '4h' | '1d'
@@ -320,7 +377,10 @@
                     { o: 20550, h: 20560, l: 20450, c: 20480 },
                     { o: 20480, h: 20490, l: 20410, c: 20450 }
                 ]
-            }
+            },
+            // Acuan Mingguan (7D) dan Bulanan (30D) untuk Hang Seng
+            weekly: { startPrice: 20100, currentPrice: 20450 },
+            monthly: { startPrice: 19650, currentPrice: 20450 }
         };
 
         // Fallback jika API sedang offline/terblokir
@@ -360,7 +420,9 @@
                     { o: 2658.00, h: 2675.00, l: 2656.00, c: 2672.00 },
                     { o: 2672.00, h: 2682.00, l: 2670.00, c: 2680.50 }
                 ]
-            }
+            },
+            weekly: { startPrice: 2630.00, currentPrice: 2680.50 },
+            monthly: { startPrice: 2560.00, currentPrice: 2680.50 }
         };
 
         document.addEventListener('DOMContentLoaded', () => {
@@ -524,7 +586,7 @@
             renderChart();
         }
 
-        // --- Live Raw JSON API Fetcher ---
+        // --- Live Raw JSON API Fetcher + Weekly & Monthly Data ---
         async function fetchMarketData() {
             const refreshIcon = document.getElementById('refreshIcon');
             if (refreshIcon) refreshIcon.classList.add('animate-spin');
@@ -532,10 +594,16 @@
             if (currentAsset === 'gold') {
                 document.getElementById('assetPrice').innerText = 'Memuat Live...';
                 try {
-                    const url = `https://data-api.binance.vision/api/v3/klines?symbol=PAXGUSDT&interval=${currentTimeframe}&limit=12`;
-                    const response = await fetch(url);
-                    if (!response.ok) throw new Error('HTTP Error ' + response.status);
-                    const rawKlines = await response.json();
+                    // 1. Fetch data timeframe aktif (1H / 4H / 1D)
+                    const tfUrl = `https://data-api.binance.vision/api/v3/klines?symbol=PAXGUSDT&interval=${currentTimeframe}&limit=12`;
+                    // 2. Fetch data 31 hari terakhir untuk perhitungan Mingguan (7D) & Bulanan (30D)
+                    const dailyUrl = `https://data-api.binance.vision/api/v3/klines?symbol=PAXGUSDT&interval=1d&limit=31`;
+
+                    const [tfRes, dailyRes] = await Promise.all([fetch(tfUrl), fetch(dailyUrl)]);
+                    if (!tfRes.ok || !dailyRes.ok) throw new Error('HTTP Error');
+
+                    const rawKlines = await tfRes.json();
+                    const rawDaily = await dailyRes.json();
 
                     const labels = [];
                     const candles = [];
@@ -557,6 +625,14 @@
                         });
                     });
 
+                    // Hitung harga 7 hari lalu & 30 hari lalu dari rawDaily
+                    const latestClose = parseFloat(rawDaily[rawDaily.length - 1][4]);
+                    const weekIdx = Math.max(0, rawDaily.length - 8);
+                    const monthIdx = 0;
+
+                    const weekStart = parseFloat(rawDaily[weekIdx][1]);
+                    const monthStart = parseFloat(rawDaily[monthIdx][1]);
+
                     activeData = { labels, candles };
                     updateUI({
                         title: 'Emas (XAU/USD Proxy)',
@@ -564,33 +640,74 @@
                         unit: '$',
                         color: '#f59e0b',
                         sourceBadge: 'Live Binance Vision API',
-                        isLive: true
+                        isLive: true,
+                        weekly: { start: weekStart, end: latestClose },
+                        monthly: { start: monthStart, end: latestClose }
                     });
                 } catch (error) {
                     console.warn('API blocked/offline, switching to fallback:', error);
-                    activeData = goldFallback[currentTimeframe];
+                    const fb = goldFallback;
+                    activeData = fb[currentTimeframe];
                     updateUI({
                         title: 'Emas (XAU/USD Proxy)',
                         category: 'Logam Mulia',
                         unit: '$',
                         color: '#f59e0b',
                         sourceBadge: 'Mode Offline / Referensi',
-                        isLive: false
+                        isLive: false,
+                        weekly: { start: fb.weekly.startPrice, end: fb.weekly.currentPrice },
+                        monthly: { start: fb.monthly.startPrice, end: fb.monthly.currentPrice }
                     });
                 }
             } else {
-                activeData = hangsengReference[currentTimeframe];
+                const hs = hangsengReference;
+                activeData = hs[currentTimeframe];
                 updateUI({
                     title: 'Hang Seng Index (HSI)',
                     category: 'Indeks Saham',
                     unit: 'pt',
                     color: '#3b82f6',
                     sourceBadge: 'Data Referensi Indeks',
-                    isLive: false
+                    isLive: false,
+                    weekly: { start: hs.weekly.startPrice, end: hs.weekly.currentPrice },
+                    monthly: { start: hs.monthly.startPrice, end: hs.monthly.currentPrice }
                 });
             }
 
             if (refreshIcon) refreshIcon.classList.remove('animate-spin');
+        }
+
+        // --- Kalkulator Evaluasi Ambang +2.5% (Mingguan & Bulanan) ---
+        function renderPeriodEvaluation(prefix, startVal, endVal, unit) {
+            const actualPct = ((endVal - startVal) / startVal) * 100;
+            const diffFromTarget = actualPct - TARGET_THRESHOLD_PCT;
+            const isPlus = actualPct >= TARGET_THRESHOLD_PCT;
+
+            const fmt = (v) => unit === '$' ? `$${v.toFixed(2)}` : `${v.toLocaleString('en-US')} pt`;
+
+            // Status Badge (PLUS jika >= 2.5%, MINUS jika < 2.5%)
+            const badge = document.getElementById(`${prefix}StatusBadge`);
+            if (isPlus) {
+                badge.className = 'px-3 py-1 rounded-xl text-xs font-extrabold bg-emerald-500/15 text-emerald-500 border border-emerald-500/30';
+                badge.innerText = `✅ PLUS (+${diffFromTarget.toFixed(2)}% di atas 2.5%)`;
+            } else {
+                badge.className = 'px-3 py-1 rounded-xl text-xs font-extrabold bg-rose-500/15 text-rose-500 border border-rose-500/30';
+                badge.innerText = `🔻 MINUS (${diffFromTarget.toFixed(2)}% dari 2.5%)`;
+            }
+
+            // Kolom 1: Pergerakan Aktual
+            const actualEl = document.getElementById(`${prefix}ActualPct`);
+            actualEl.innerText = `${actualPct >= 0 ? '+' : ''}${actualPct.toFixed(2)}%`;
+            actualEl.className = `text-xl font-extrabold ${actualPct >= 0 ? 'text-emerald-500' : 'text-rose-500'}`;
+            document.getElementById(`${prefix}PriceRange`).innerText = `${fmt(startVal)} → ${fmt(endVal)}`;
+
+            // Kolom 2: Hasil Selisih terhadap batas 2.5%
+            const diffEl = document.getElementById(`${prefix}ThresholdDiff`);
+            diffEl.innerText = `${diffFromTarget >= 0 ? '+' : ''}${diffFromTarget.toFixed(2)}%`;
+            diffEl.className = `text-xl font-extrabold ${isPlus ? 'text-emerald-500' : 'text-rose-500'}`;
+            document.getElementById(`${prefix}ThresholdNote`).innerText = isPlus
+                ? `Surplus +${diffFromTarget.toFixed(2)}% (Status PLUS)`
+                : `Kurang ${Math.abs(diffFromTarget).toFixed(2)}% (Status MINUS)`;
         }
 
         function updateUI(meta) {
@@ -641,6 +758,10 @@
             document.getElementById('metricHigh').innerText = fmt(highPrice);
             document.getElementById('metricLow').innerText = fmt(lowPrice);
             document.getElementById('metricClose').innerText = fmt(closePrice);
+
+            // Update Evaluasi Mingguan & Bulanan
+            if (meta.weekly) renderPeriodEvaluation('weekly', meta.weekly.start, meta.weekly.end, meta.unit);
+            if (meta.monthly) renderPeriodEvaluation('monthly', meta.monthly.start, meta.monthly.end, meta.unit);
 
             renderChart(meta);
             renderTable(meta);
